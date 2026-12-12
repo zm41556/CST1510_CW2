@@ -1,0 +1,2 @@
+challenge_user,$2b$12$vjWMakbnyBQib1rp4CGLsuDK8ys/ybanCW4wkW7B3En.LvciIpdyG
+challenge_user,$2b$12$jvyCk00g/iU/tAstAngrQODryKNKLgx4SG9CDPpSTcCr1NMAvQWcC
